@@ -1,0 +1,12 @@
+{"skill": "landing-critique", "queries": [
+  {"query": "Review my landing page at localhost:4321 like an awwwards judge, score each section and give me a ranked fix list", "should_trigger": true, "split": "train"},
+  {"query": "oceń mi tę stronę główną niezależnie, ze zrzutami ekranu, co poprawić najpierw", "should_trigger": true, "split": "train"},
+  {"query": "the sections after our hero look like generic dark SaaS, critique the whole page honestly with screenshots", "should_trigger": true, "split": "train"},
+  {"query": "before I show the client, run an independent critique of the new homepage on desktop and mobile", "should_trigger": true, "split": "validation"},
+  {"query": "give the landing page a score out of 10 with evidence and P0/P1 fixes", "should_trigger": true, "split": "validation"},
+  {"query": "review this pull request for bugs", "should_trigger": false, "split": "train"},
+  {"query": "critique my essay on climate policy", "should_trigger": false, "split": "train"},
+  {"query": "fix the broken link in the footer", "should_trigger": false, "split": "train"},
+  {"query": "run lighthouse on the homepage and tell me the seo score", "should_trigger": false, "split": "validation"},
+  {"query": "review our database schema for the orders table", "should_trigger": false, "split": "validation"}
+]}

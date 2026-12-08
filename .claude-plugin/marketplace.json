@@ -10,7 +10,18 @@
       "source": "./",
       "description": "Find agent friction, then scope, write, test, review and vet Agent Skills as small single-job skills.",
       "license": "MIT",
-      "skills": ["./skills/authoring/"]
+      "skills": [
+        "./skills/authoring/"
+      ]
+    },
+    {
+      "name": "landing",
+      "source": "./",
+      "description": "Picture-first, screenshot-gated builds of cinematic landing pages with a 3D hero: concepts, hero, sections, independent critique and real scroll-performance checks.",
+      "license": "MIT",
+      "skills": [
+        "./skills/landing/"
+      ]
     }
   ]
 }

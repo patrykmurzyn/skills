@@ -1,0 +1,22 @@
+{"skill": "landing-studio", "queries": [
+  {"query": "Zrób mi landing page z efektem wow, z kulą 3D w hero która kręci się przy scrollu", "should_trigger": true, "split": "train"},
+  {"query": "Create a homepage for our podcast with one 3D element as its centrepiece. I want it to look really impressive.", "should_trigger": true, "split": "train"},
+  {"query": "I'm going to bed — design and build a magical landing page for my candle shop overnight, pictures first then code, pick the best direction yourself", "should_trigger": true, "split": "train"},
+  {"query": "we need a launch page for the new app, cinematic, threejs hero object, scroll animations, the works", "should_trigger": true, "split": "train"},
+  {"query": "build a landing site like those awwwards ones, big 3D hero, dark and moody, for a whisky distillery", "should_trigger": true, "split": "train"},
+  {"query": "Potrzebuję strony głównej dla mojej marki ceramiki, coś premium z obiektem 3D na start, pokaż mi najpierw kilka koncepcji jako obrazki", "should_trigger": true, "split": "validation"},
+  {"query": "redo our homepage hero so it has a rotating 3D product and feels premium, then polish the rest of the page to match", "should_trigger": true, "split": "validation"},
+  {"query": "can you make a stunning one-page site for my band with a 3d centrepiece, i want to choose from screenshots before you code it", "should_trigger": true, "split": "validation"},
+  {"query": "Design a landing page for a kids' storybook product, mascots, interactive bits, a wow hero", "should_trigger": true, "split": "train"},
+  {"query": "Make the hero section of apps/web/src/pages/index.astro impressive with a WebGL centrepiece and build the sections below it", "should_trigger": true, "split": "validation"},
+  {"query": "fix the padding on the pricing cards in src/components/Pricing.tsx, they're misaligned on mobile", "should_trigger": false, "split": "train"},
+  {"query": "Design a logo for my bakery", "should_trigger": false, "split": "train"},
+  {"query": "build me an analytics dashboard page showing weekly signups", "should_trigger": false, "split": "train"},
+  {"query": "The carousel section lags when I scroll, can you find out why?", "should_trigger": false, "split": "train"},
+  {"query": "write the copy for our landing page headline, 5 options", "should_trigger": false, "split": "validation"},
+  {"query": "set up a Three.js scene that renders a GLTF model for our product configurator in the admin panel", "should_trigger": false, "split": "train"},
+  {"query": "add Google Analytics to the landing page", "should_trigger": false, "split": "validation"},
+  {"query": "convert this Figma landing page design to HTML exactly as drawn", "should_trigger": false, "split": "train"},
+  {"query": "Review my landing page and give it a score with a list of fixes", "should_trigger": false, "split": "validation"},
+  {"query": "deploy the landing page to Cloudflare Pages", "should_trigger": false, "split": "train"}
+]}

@@ -6,6 +6,7 @@ Notable changes to this repo. The format follows [Keep a Changelog](https://keep
 
 ### Added
 
+- `landing` group, all 0.1.0 and experimental: `landing-studio` (router), `landing-concepts`, `landing-hero-3d`, `landing-sections`, `landing-critique`, `landing-perf`. Baseline: an unaided agent asked for a homepage with one 3D centrepiece built a competent page from its first idea, showed the owner no options, graded only itself and changed brand decisions on its own. The rules come from a full GlassFable build: two-layer parallax read as cardboard, one-off animations left empty frames, parallax exposed layer edges, a builder scored itself 8.9 against an independent 8.3, sections after the hero collapsed into a template, and a vsync-capped FPS probe reported 60 FPS while the owner saw lag. Bundled scripts: Codex image generation, frame and screenshot capture, and a CDP scroll trace.
 - Repo tooling: `scripts/install.sh`, `scripts/validate.sh`, `scripts/catalog.py` and a CI workflow.
 - `authoring` group: `skill-authoring` (router), `skill-scoping`, `skill-writing`, `skill-testing`, all experimental.
 - `skill-review` 0.1.0: usage report from local Claude Code and Codex transcripts (`usage.py`), corrections to fixes, re-tests on new models, hide and retire.
