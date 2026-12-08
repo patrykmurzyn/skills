@@ -1,0 +1,12 @@
+{"skill": "landing-perf", "queries": [
+  {"query": "The carousel section lags when I scroll, can you find out why?", "should_trigger": true, "split": "train"},
+  {"query": "strona mocno laguje przy przewijaniu w sekcji z kafelkami, napraw to", "should_trigger": true, "split": "train"},
+  {"query": "our three.js hero says 60fps in the test but feels janky on my macbook when scrolling", "should_trigger": true, "split": "train"},
+  {"query": "before we ship the landing page, profile the scroll performance of every section under cpu throttling", "should_trigger": true, "split": "validation"},
+  {"query": "scrolling stutters right when the parallax section comes in, investigate", "should_trigger": true, "split": "validation"},
+  {"query": "the API endpoint /orders is slow, profile it", "should_trigger": false, "split": "train"},
+  {"query": "reduce our JS bundle size, the build output is 2MB", "should_trigger": false, "split": "train"},
+  {"query": "make the hero animation smoother and more magical, it feels plain", "should_trigger": false, "split": "train"},
+  {"query": "the postgres query for the dashboard takes 4 seconds", "should_trigger": false, "split": "validation"},
+  {"query": "add a loading spinner while the page fetches data", "should_trigger": false, "split": "validation"}
+]}

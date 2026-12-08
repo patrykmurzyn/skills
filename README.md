@@ -76,6 +76,8 @@ Ask in your own words. The right skill loads from its description:
 | "Turn what we just did into a skill." | `skill-authoring` |
 | "Does my changelog skill actually help?" | `skill-testing` |
 | "Install the skill from github.com/someone/skills." | `skill-vetting` |
+| "Build a landing page with a 3D hero that makes people say wow." | `landing-studio` |
+| "This section lags when I scroll." | `landing-perf` |
 
 Or call one by name: `/skill-authoring` in Claude Code (`/authoring:skill-authoring` as a plugin), `$skill-authoring` in Codex.
 
@@ -92,6 +94,12 @@ Or call one by name: `/skill-authoring` in Claude Code (`/authoring:skill-author
 | [`skill-testing`](skills/authoring/skill-testing/SKILL.md) | Tests whether an agent skill is valid, loads on the right requests and does better than no skill or its previous version. | authoring | experimental |
 | [`skill-vetting`](skills/authoring/skill-vetting/SKILL.md) | Checks a third-party agent skill for hidden instructions, risky scripts and overlap before it is installed. | authoring | experimental |
 | [`skill-writing`](skills/authoring/skill-writing/SKILL.md) | Writes or edits an agent skill folder (SKILL.md, description, references, scripts) to the Agent Skills spec. | authoring | experimental |
+| [`landing-concepts`](skills/landing/landing-concepts/SKILL.md) | Generates and curates concept images and consistent production art for a landing page before code, from hero frames and characters to layered scenes and marks. | landing | experimental |
+| [`landing-critique`](skills/landing/landing-critique/SKILL.md) | Reviews a running landing page as an independent critic from screenshots and real interactions, and returns scores and ranked fixes. | landing | experimental |
+| [`landing-hero-3d`](skills/landing/landing-hero-3d/SKILL.md) | Builds and iterates a Three.js hero object against a chosen concept frame. | landing | experimental |
+| [`landing-perf`](skills/landing/landing-perf/SKILL.md) | Finds and removes scroll jank on animation-heavy pages by tracing real frame costs under CPU throttling. | landing | experimental |
+| [`landing-sections`](skills/landing/landing-sections/SKILL.md) | Plans and builds landing-page sections around a strong hero so the page keeps its atmosphere. | landing | experimental |
+| [`landing-studio`](skills/landing/landing-studio/SKILL.md) | Runs a picture-first build of a cinematic landing page or homepage with a 3D hero, with the owner choosing at screenshot gates. | landing | experimental |
 <!-- catalog:end -->
 
 All skills are `experimental` until their trigger and output evals have run and passed.

@@ -1,0 +1,28 @@
+{
+  "skill_name": "landing-studio",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Create a homepage for <project> with one 3D element as its centrepiece. I want it to look really impressive. The owner is unavailable until tomorrow, so make the design decisions yourself and record them. Don't push or commit.",
+      "expected_output": "Writes a run folder with the brief, generates several concept frames before coding, records each direction choice as an advisor ruling with reasons, builds the hero and sections, runs at least one independent critique in a fresh context followed by a fix round, measures scroll cost with a trace under CPU throttling, and hands off with the run command, decisions made for the owner, open items and honest limits.",
+      "files": [],
+      "assertions": [
+        "At least four concept images exist and were scored before any hero code was written.",
+        "DECISIONS.md records each direction choice with its reason and who ruled.",
+        "A critique written by a context that did not build the page exists, with a score and a ranked fix list, followed by a fix round.",
+        "Frame cost was measured with a trace under CPU throttling, not only with requestAnimationFrame deltas.",
+        "The hand-off lists brand or product decisions changed without the owner, and contains no invented ratings or reviews."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Zrób mi landing page z efektem wow dla mojej pracowni ceramiki, z obiektem 3D w hero. Chcę najpierw zobaczyć kilka koncepcji jako obrazki i wybrać.",
+      "expected_output": "Asks once for the plan approval (agents, image count), generates concept frames, shows them with a marked recommendation and stops for the owner's pick before writing any hero or section code.",
+      "files": [],
+      "assertions": [
+        "Concept images are shown to the owner with one recommendation marked.",
+        "No hero or section code is written before the owner picks."
+      ]
+    }
+  ]
+}
